@@ -1,8 +1,8 @@
 class Jsignpdf < Formula
   desc "Add digital signatures to PDF documents (GUI and CLI)"
   homepage "https://github.com/intoolswetrust/jsignpdf"
-  url "https://github.com/intoolswetrust/jsignpdf/releases/download/JSignPdf_3_2_1/jsignpdf-3.2.1-full.zip"
-  sha256 "efe398221f04d5dc1632ebec989edf445e5b51c2cbea7893ec1b220ed1a2ffa3"
+  url "https://github.com/intoolswetrust/jsignpdf/releases/download/JSignPdf_3_3_0/jsignpdf-3.3.0-full.zip"
+  sha256 "c569dca74ecc4d3415e7c23bcfa8fa5b39aab30326621dd917abe9bbbe985c92"
   license any_of: ["MPL-2.0", "LGPL-2.1-only"]
 
   livecheck do
