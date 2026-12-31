@@ -6,7 +6,7 @@ Homebrew tap `intoolswetrust/tap`. It currently holds one formula, `Formula/jsig
 ## Layout
 
 - `Formula/*.rb`: formulae
-- `.github/workflows/tests.yml`: CI (audit, install and test on macOS arm/x86 and Ubuntu);
+- `.github/workflows/tests.yml`: CI (audit, install and test on macOS arm64 and Ubuntu);
   also reusable via `workflow_call`
 - `.github/workflows/bump.yml`: manual version bump; tests first, then pushes to `main`
 - `scripts/bump-jsignpdf.sh VERSION [SHA256]`: rewrites `url`/`sha256` in the formula
